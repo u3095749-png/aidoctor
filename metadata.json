@@ -1,0 +1,6 @@
+{
+  "name": "MediPulse AI - Advanced Healthcare & AI Doctor Guide",
+  "description": "Comprehensive AI Doctor & Healthcare Guide website with symptom checker, disease library, medicine guide, and nutrition tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
